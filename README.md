@@ -47,7 +47,3 @@ Converts raw voice dumps into a structured 10-slide startup pitch deck and a 60-
 - ♟️ I play casual chess on Duolingo.
 - 🗣️ I speak Konkani, Kannada, Hindi, English, Marathi, and Urdu.
 - 📚 I am learning Spanish, German, Bengali, Punjabi, Russian, and Japanese.
-
-## Let's connect
-
-Explore my work on [GitHub](https://github.com/NotADIM2). Thanks for visiting! ⭐
