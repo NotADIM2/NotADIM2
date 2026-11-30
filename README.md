@@ -1,48 +1,53 @@
 # Hey, I'm Adarsh 👋
 
-CSE student. I build AI things, then design screens nice enough that people forgive the AI when it's wrong.
+CSE student focused on **frontend engineering**, AI-powered products, and turning thoughtful interfaces into working applications.
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white)
+I build AI systems that solve real problems, then shape the experience around the people using them.
 
-## 🎯 Goal
+## Current focus
 
-To become a **Frontend engineer**: someone who builds the client-facing side of websites and applications — everything users see and interact with.
+- Building polished, accessible client-facing experiences
+- Connecting AI APIs and agents to practical workflows
+- Strengthening frontend foundations in JavaScript and TypeScript
 
-## 💻 What I know
+## Skills
 
-- 🎨 **UI/UX design**: Figma, wireframes and prototypes, and turning designs into working screens.
-- 🤖 **AI agents & LLMs**: prompting, agent workflows, and connecting AI APIs to real apps.
-- 🧩 **CS fundamentals**: data structures & algorithms, and object-oriented programming.
+**Frontend & design:** JavaScript, TypeScript, HTML, CSS, Figma, responsive UI/UX
 
-## 🧠 About me
+**AI & applications:** Python, Node.js, Supabase, prompt engineering, agent workflows
 
-- 🏃 Morning runner, slowly adding distance. Best run so far is 5K, longest walk is 8.1K.
-- ♟️ Casual chess on Duolingo. The owl now judges my Spanish and my openings.
-- 🗣️ I speak Konkani, Kannada, Hindi, English, Marathi and Urdu.
-- 📚 Currently learning Spanish, German, Bengali, Punjabi, Russian and Japanese. Twelve languages, and I still can't explain my code in any of them.
+**CS foundations:** Data structures, algorithms, and object-oriented programming
 
-## 🚀 Stuff I have built :
+## Featured projects
 
-**🤖 [Backroom](https://github.com/NotADIM2/Backroom)**
-Two AI agents check refund requests in a chat room, and a human signs off before the customer hears anything. Basically a tiny office, minus the coffee.
+### 🤖 [Backroom](https://github.com/NotADIM2/Backroom)
 
-**✋ [Hand Gesture Analyser](https://github.com/NotADIM2/Hand_Gesture_Analyser)**
-Wave at your webcam and it actually gets you: 25 gestures, sign language turned into speech, and slides or music controlled with your hands. 400+ tests, because I trust nothing.
+Two AI agents review simulated refund requests in a chat room, while a human approves the final response.
 
-**🎤 [VoxDeck](https://github.com/NotADIM2/VoxDeck)** · [live demo](https://voxdeck-chi.vercel.app)
-Ramble into your mic and get back an investor-ready 10-slide pitch deck and a 60-second pitch script. Talking finally pays off.
+- **Stack:** JavaScript, HTML
+- **Highlights:** Agent-to-agent conversation, human approval flow, and simulated orders and payments
 
----
+### ✋ [Hand Gesture Analyser](https://github.com/NotADIM2/Hand_Gesture_Analyser)
 
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=NotADIM2&theme=dark&hide_border=true&layout=compact)
+Recognizes 25 hand gestures from a webcam to produce sign-language speech and control slides or music.
 
+- **Stack:** Python
+- **Highlights:** Real-time webcam interaction and automated test coverage
 
+### 🎤 [VoxDeck](https://github.com/NotADIM2/VoxDeck)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NotADIM2&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="NotADIM2 profile views" />
-</p>
+Converts raw voice dumps into a structured 10-slide startup pitch deck and a 60-second pitch script.
 
-<p align="center">
-  <i>Thanks for visiting! ⭐ Feel free to check out my repos.</i>
-</p>
+- **Stack:** TypeScript, CSS
+- **Links:** [Repository](https://github.com/NotADIM2/VoxDeck) · [Live demo](https://voxdeck-chi.vercel.app)
 
+## Outside the code
+
+- 🏃 I am a morning runner working toward the next 5K milestone. My longest walk is 8.1K.
+- ♟️ I play casual chess on Duolingo.
+- 🗣️ I speak Konkani, Kannada, Hindi, English, Marathi, and Urdu.
+- 📚 I am learning Spanish, German, Bengali, Punjabi, Russian, and Japanese.
+
+## Let's connect
+
+Explore my work on [GitHub](https://github.com/NotADIM2). Thanks for visiting! ⭐
