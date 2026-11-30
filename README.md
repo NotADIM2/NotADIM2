@@ -1,9 +1,5 @@
 # Hey, I'm Adarsh 👋
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-animation-static.png">
-  <img src="assets/profile-animation.gif" alt="Adarsh: Frontend Engineer, AI and Agent Builder, UI/UX-minded Developer" width="900">
-</picture>
 
 CSE student focused on **frontend engineering**, AI-powered products, and turning thoughtful interfaces into working applications.
 
@@ -40,6 +36,3 @@ I build AI systems that solve real problems, then shape the experience around th
   Spanish, German, Bengali, Punjabi, Russian, and Japanese.
 </details>
 
-## Let's connect
-
-Explore my work on [GitHub](https://github.com/NotADIM2). Thanks for visiting! ⭐
