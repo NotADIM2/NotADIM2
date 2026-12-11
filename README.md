@@ -1,8 +1,3 @@
-# Hey, I'm Adarsh 👋
-
-
-CSE student focused on **frontend engineering**, AI-powered products, and turning thoughtful interfaces into working applications.
-
 I build AI systems that solve real problems, then shape the experience around the people using them.
 
 ## Current focus
