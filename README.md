@@ -17,7 +17,7 @@ I build AI systems that solve real problems, then shape the experience around th
 
 ## Outside the code
 
-- 🏃 I am a morning runner working toward the next 42k milestone. My longest walk is 24K.
+- 🏃 I am a morning runner working toward the next 42k milestone. My longest RUN is 24K.
 - ♟️ I play casual chess on Duolingo.
 
 <details>
