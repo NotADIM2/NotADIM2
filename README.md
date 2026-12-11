@@ -1,3 +1,4 @@
+## About Me
 I build AI systems that solve real problems, then shape the experience around the people using them.
 
 ## Current focus
